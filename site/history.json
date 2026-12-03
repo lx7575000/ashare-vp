@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T16:03:57",
+  "updated_at": "2026-12-03T14:38:39+08:00",
   "items": [
+    {
+      "date": "2026-12-03",
+      "session": "1400",
+      "session_label": "14:00 盘中",
+      "regime": "偏强",
+      "avg_score": 59.92,
+      "asset_count": 25,
+      "generated_at": "2026-12-03T14:38:39+08:00",
+      "file": "2026-12-03_1400.html"
+    },
     {
       "date": "2026-12-02",
       "session": "close",
